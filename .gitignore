@@ -1,0 +1,19 @@
+# Created by start-demo.ps1 at runtime (temp files / pycache)
+.runtime/
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp file written by server.py while refreshing data/route_osrm.json
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office lock files (when the .pptx is open)
+~$*
